@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # mo-513347-lean
 
 Standalone zero-import Lean `4.37.1` proof of exact mod-8 rigidity for both the prime `p` and every prime divisor of the reduced denominator `d` in rational fourth-power representations `p = (a / d)^4 + (b / d)^4` ([MathOverflow 513347](https://mathoverflow.net/questions/513347), [google-deepmind/formal-conjectures#12852](https://github.com/google-deepmind/formal-conjectures/pull/12852)).
